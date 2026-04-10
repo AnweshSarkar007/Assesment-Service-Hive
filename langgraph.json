@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "social_to_lead_agent": "./agent.py:graph"
+  },
+  "env": ".env"
+}
